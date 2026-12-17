@@ -1,5 +1,7 @@
 # DOS Screensavers + Screensaver Engine
 
+Yea, yea, this whole description is written by Claude, but this block is written by me. Claude helped me to make screensavers for DOS; a firework screensaver I made with the help of ChatGPT during the Diwali festival. clrcircle was also made with the help of chat gpt, i asked it to make that because i wanted to check the aspect ratio, the matrix screensaver i wanted to make for a long time and claude made it in less time, and the bubbles screensaver is the most complicated of them all, it is inspired by windows 7's bubbles screensaver and claude made it, my contribution in them was the testing in dosbox and real hardware, giving the initial idea and the ui design of settings pages. 
+
 Four VGA screensavers for MS-DOS and a resident **screensaver engine** that
 starts them after a period of inactivity: at the DOS prompt *or inside a
 running text-mode program*. Press a key and you're back exactly where you
