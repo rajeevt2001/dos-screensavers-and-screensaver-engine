@@ -22,12 +22,19 @@ DOSBox-X).
 | `CLRCIRCL.EXE` | Color Circle: a color-cycling circle, still or bouncing in graphics mode. |
 
 ![Firework](screenshots/firework.png)
+
 Firework
+
 ![Bubbles](screenshots/bubbles.png)
+
 Bubbles
+
 ![Matrix](screenshots/matrix.png)
+
 Matrix
+
 ![Color Circle](screenshots/clrcircle.png)
+
 Color circle
 
 ## Requirements
