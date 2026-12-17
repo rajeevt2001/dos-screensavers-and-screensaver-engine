@@ -14,10 +14,10 @@ DOSBox-X).
 |---|---|
 | `SSENGINE.COM` | The engine (TSR). Swaps the running program out to XMS, runs a saver, swaps it back. |
 | `SSSET.EXE` | The engine's main screen: choose the saver and wait time, preview, configure. |
-| `BUBBLES.EXE` | Soap bubbles floating over your text screen. |
-| `MATRIX.EXE` | Digital rain, in text mode or nine graphics resolutions. |
-| `FIREWORK.EXE` | Fireworks with anti-aliased sparks, nine resolutions. |
-| `CLRCIRCL.EXE` | Color Circle: a color-cycling circle, still or bouncing. |
+| `BUBBLES.EXE` | Soap bubbles floating over your text screen in graphics mode. |
+| `MATRIX.EXE` | Digital rain, in text mode or graphics. |
+| `FIREWORK.EXE` | Fireworks with anti-aliased sparks, in graphics mode. |
+| `CLRCIRCL.EXE` | Color Circle: a color-cycling circle, still or bouncing in graphics mode. |
 
 ## Requirements
 
@@ -26,12 +26,14 @@ DOSBox-X).
   screen to start over.
 - Higher resolutions (640x400 and up) need a VESA BIOS or driver; settings
   pages show only what your card supports where possible.
-- A mouse is optional (settings pages and "mouse wakes" use it).
+- A mouse is optional (settings pages use it).
 
 ## Install
 
 Copy everything from `BIN\` into one folder, e.g. `C:\SAVERS`, then add this
 as the **last** line of `AUTOEXEC.BAT` (load it low, not with `LH`):
+
+I made the bin folder as release too
 
 ```
 C:\SAVERS\SSENGINE /LOAD
