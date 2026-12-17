@@ -10,6 +10,8 @@ were.
 Written in C for Turbo C++ 3.0, for real 386/486 hardware (also runs in
 DOSBox-X).
 
+![Screensaver Engine](screenshots/engine.png)
+
 | Program | What it is |
 |---|---|
 | `SSENGINE.COM` | The engine (TSR). Swaps the running program out to XMS, runs a saver, swaps it back. |
@@ -18,6 +20,11 @@ DOSBox-X).
 | `MATRIX.EXE` | Digital rain, in text mode or graphics. |
 | `FIREWORK.EXE` | Fireworks with anti-aliased sparks, in graphics mode. |
 | `CLRCIRCL.EXE` | Color Circle: a color-cycling circle, still or bouncing in graphics mode. |
+
+![Firework](screenshots/firework.png)
+![Bubbles](screenshots/bubbles.png)
+![Matrix](screenshots/matrix.png)
+![Color Circle](screenshots/clrcircle.png)
 
 ## Requirements
 
