@@ -127,6 +127,4 @@ BUBBLES\                 Bubbles
 
 ## License
 
-GNU General Public License v3.0 or later: see `LICENSE`. You may use, change
-and share these programs; anything you distribute that is based on them must
-be released under the GPL too, with its source code.
+GNU General Public License v3.0
